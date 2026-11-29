@@ -1,0 +1,27 @@
+// Bank soal Latihan (contoh tes). Format: [bab, kesulitan, soal, pilihan, nomorJawabanBenar(mulai 0), penjelasan]
+window.SOAL = [
+  [1,'mudah','I ...... from Chicago.',['am','is','are'],0,'I berpasangan dengan am.'],
+  [1,'mudah','You ...... from Seoul.',['am','is','are'],2,'You berpasangan dengan are.'],
+  [1,'mudah','My name ...... Paula.',['am','is','are'],1,'Nama (satu hal) berpasangan dengan is.'],
+  [1,'mudah','She ...... a woman.',['are','is','am'],1,'She berpasangan dengan is.'],
+  [1,'sedang','Pilih kalimat yang benar.',['I is from Jakarta.','I am from Jakarta.','I are from Jakarta.'],1,'I selalu berpasangan dengan am.'],
+  [1,'sedang','Pilih kalimat yang benar.',['You is a student.','You am a student.','You are a student.'],2,'You berpasangan dengan are.'],
+  [1,'sedang','Pilih kalimat yang benar.',['She is a doctor.','She are a doctor.','She am a doctor.'],0,'She berpasangan dengan is.'],
+  [1,'sedang','Pilih kalimat yang benar.',['My name are Paula.','My name is Paula.','My name am Paula.'],1,'My name berpasangan dengan is.'],
+  [1,'sulit','Mana kalimat yang salah?',['I am a teacher.','He is a student.','They is from Seoul.'],2,'They berpasangan dengan are.'],
+  [1,'sulit','You ...... my teacher.',['is','are','am'],1,'You berpasangan dengan are.'],
+  [2,'mudah','Is she a teacher? Jawaban pendek (ya):',['Yes, she is.','Yes, she are.','Yes, she am.'],0,'Jawab dengan to be yang sama: is.'],
+  [2,'mudah','Pilih a atau an: ...... apple',['a','an'],1,'Apple diawali bunyi vokal, jadi pakai an.'],
+  [2,'mudah','Pilih a atau an: ...... book',['a','an'],0,'Book diawali bunyi konsonan, jadi pakai a.'],
+  [2,'sedang','Are you a student? Jawaban pendek (ya):',['Yes, I am.','Yes, I are.','Yes, I is.'],0,'Pertanyaan dengan are dijawab dengan I am.'],
+  [2,'sedang','Pilih a atau an: ...... umbrella',['a','an'],1,'Umbrella diawali bunyi vokal.'],
+  [2,'sedang','Pilih kalimat tanya yang benar.',['Are you from Seoul?','You from Seoul are?','Is you from Seoul?'],0,'To be ditaruh di depan untuk bertanya.'],
+  [2,'sulit','Ubah ke pertanyaan: He is a doctor.',['Is he a doctor?','He is a doctor?','Does he a doctor?'],0,'Pindahkan is ke depan.'],
+  [2,'sulit','Is he a doctor? Jawaban pendek (tidak):',['No, he isn\'t.','No, he aren\'t.','No, he doesn\'t.'],0,'Jawab dengan to be yang sama.'],
+  [3,'mudah','She ...... English every day.',['speak','speaks'],1,'He/she/it + kata kerja + s.'],
+  [3,'mudah','I ...... in an office.',['work','works'],0,'I tidak memakai s.'],
+  [3,'sedang','He ...... coffee every morning.',['drink','drinks'],1,'He + kata kerja + s.'],
+  [3,'sedang','They ...... at a hospital.',['work','works'],0,'They tidak memakai s.'],
+  [4,'mudah','We ...... breakfast at seven.',['eat','eats'],0,'We tidak memakai s.'],
+  [4,'mudah','My brother ...... football.',['play','plays'],1,'My brother = he, jadi pakai s.']
+].map(function (a) { return { b: a[0], l: a[1], q: a[2], o: a[3], a: a[4], e: a[5] }; });
