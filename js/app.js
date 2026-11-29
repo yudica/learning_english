@@ -264,7 +264,7 @@
       var b = bab(+m[1]), pg = +seg[1] || 1;
       view = (b && b.p[pg - 1]) ? pageView(b.id, pg) : notFound(); cur = '';
     }
-    else if (seg[0] === 'kosa-kata') { view = dictView({ title: 'Kosa Kata', hint: 'Klik kata untuk melihat cara baca dan artinya. Cara baca hanya perkiraan.', ph: 'Cari kata Inggris atau arti', data: KOSA, mode: 'select', groups: uniq(KOSA), cols: ['English'], unit: 'kata' }); cur = 'kosa-kata'; }
+    else if (seg[0] === 'kosa-kata') { view = dictView({ title: 'Kosa Kata', hint: 'Klik kata untuk melihat cara baca dan artinya. Cara baca hanya perkiraan.', ph: 'Cari kata Inggris atau arti', data: KOSA, mode: 'select', groups: uniq(KOSA).sort(function (a, b) { return parseInt(a, 10) - parseInt(b, 10); }), cols: ['English'], unit: 'kata' }); cur = 'kosa-kata'; }
     else if (seg[0] === 'kalimat') { view = dictView({ title: 'Kalimat', hint: 'Klik kalimat untuk melihat cara baca dan artinya.', ph: 'Cari kalimat atau arti', data: KAL, mode: 'chips', groups: uniq(KAL), cols: ['Kalimat'], unit: 'kalimat' }); cur = 'kalimat'; }
     else if (seg[0] === 'latihan') {
       view = seg[1] === 'soal' ? soalView() : seg[1] === 'hasil' ? hasilView() : latihanView(); cur = 'latihan';
